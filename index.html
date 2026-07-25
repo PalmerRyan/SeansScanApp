@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Worth Scanner</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>💰 Worth Scanner</h1>
+    <p>Point your camera at an object and press Scan.</p>
+
+    <div class="camera-container">
+        <video id="camera" autoplay playsinline></video>
+        <canvas id="canvas" style="display:none;"></canvas>
+    </div>
+
+    <button id="scanBtn">📷 Scan Item</button>
+
+    <div id="loading" style="display:none;">
+        Scanning...
+    </div>
+
+    <div id="result">
+        <h2>Result</h2>
+
+        <p>
+            <strong>Item:</strong>
+            <span id="itemName">None</span>
+        </p>
+
+        <p>
+            <strong>Estimated Value:</strong>
+            <span id="itemValue">$0</span>
+        </p>
+
+        <p>
+            <strong>Confidence:</strong>
+            <span id="confidence">0%</span>
+        </p>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
